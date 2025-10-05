@@ -1,0 +1,1606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pefennig group - Shaping the Future of Logistics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables for consistent theming */
+        :root {
+            --primary-blue: #005AA3;
+            --dark-charcoal: #000000;
+            --light-gray: #F5F7FA;
+            --teal-accent: #00B0B9;
+            --white: #FFFFFF;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+            color: var(--dark-charcoal);
+            line-height: 1.6;
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 16px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #0099a3;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .btn-header {
+            background-color: var(--teal-accent);
+            color: var(--white);
+            padding: 10px 20px;
+            font-size: 14px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-blue);
+            border-radius: 6px;
+            margin-right: 10px;
+            position: relative;
+        }
+
+        .logo-icon:after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 24px;
+            height: 24px;
+            background-color: var(--white);
+            clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            align-items: center;
+        }
+
+        nav li {
+            margin-left: 30px;
+            position: relative;
+        }
+
+        nav a {
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 10px 0;
+        }
+
+        nav a:hover {
+            color: var(--teal-accent);
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: var(--white);
+            min-width: 250px;
+            box-shadow: var(--shadow);
+            border-radius: 4px;
+            padding: 20px;
+            z-index: 1;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .mega-menu {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .service-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+
+        .service-item:hover {
+            background-color: var(--light-gray);
+            transform: translateX(5px);
+        }
+
+        .service-icon {
+            width: 40px;
+            height: 40px;
+            background-color: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: var(--primary-blue);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-blue);
+        }
+
+        /* Home Section */
+        .home {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #003d6b 100%);
+            color: var(--white);
+            padding: 120px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .home::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="none"/><path d="M0,0 L100,100 M100,0 L0,100" stroke="rgba(255,255,255,0.05)" stroke-width="1"/></svg>');
+            opacity: 0.3;
+        }
+
+        .home-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .home h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .home p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .home-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .home-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+
+        .home-stat {
+            text-align: center;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+
+        .home-stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: var(--teal-accent);
+        }
+
+        .home-stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 800px;
+            overflow: hidden;
+            color: var(--white);
+        }
+
+        .hero-slider {
+            position: relative;
+            height: 100%;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .slide-1 {
+         background: linear-gradient(135deg, rgba(0, 90, 163, 0.50) 0%, rgba(0, 176, 185, 0.50) 100%), url('https://www.pfenning-logistics.com/wp-content/uploads/multicube-rhein-neckar-mit-PV-Anlage-1-1920x1279.jpg');
+        }
+
+       .slide-2 {
+        background: linear-gradient(135deg, rgba(0, 90, 163, 0.50) 0%, rgba(0, 176, 185, 0.50) 100%), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+        }
+
+       .slide-3 {
+        background: linear-gradient(135deg, rgba(0, 90, 163, 0.50) 0%, rgba(0, 176, 185, 0.50) 100%), url('https://www.pfenning-logistics.com/wp-content/uploads/2018/11/LKW-Gruppe-Leute-1170x780.jpg');
+        }
+      
+        .hero-content {
+            max-width: 600px;
+            padding: 0 20px;
+            margin-left: 10%;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: slideInLeft 1s ease;
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            animation: slideInLeft 1s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            animation: slideInLeft 1s ease 0.4s both;
+        }
+
+        .slider-controls {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+        }
+
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-dot.active {
+            background-color: var(--white);
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background-color: var(--light-gray);
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .trust-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .trust-text {
+            font-weight: 600;
+            color: var(--primary-blue);
+            white-space: nowrap;
+            margin-right: 30px;
+        }
+
+        .cert-logos {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            overflow-x: auto;
+            padding: 10px 0;
+        }
+
+        .cert-logo {
+            height: 40px;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+
+        .cert-logo:hover {
+            opacity: 1;
+            transform: translateY(-2px);
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--white);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 400px;
+            background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--dark-charcoal);
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: var(--light-gray);
+            transition: var(--transition);
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--dark-charcoal);
+            font-weight: 500;
+        }
+
+        /* USP Section */
+        .usps {
+            background-color: var(--light-gray);
+        }
+
+        .usps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .usp-card {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .usp-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .usp-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background-color: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            font-size: 2rem;
+            transition: var(--transition);
+        }
+
+        .usp-card:hover .usp-icon {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .usp-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            height: 300px;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+
+        .service-card:hover .service-bg {
+            transform: scale(1.05);
+        }
+
+        .service-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0, 90, 160, 0.5), rgba(0, 90, 160, 0.5));
+            display: flex;
+            align-items: flex-end;
+            padding: 30px;
+            color: var(--white);
+        }
+
+        .service-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        /* Industries Section */
+        .industries-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .map-container {
+            position: relative;
+            height: 400px;
+            background-color: var(--light-gray);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .world-map {
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1485738422979-f5c462d49f74?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1799&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .industries-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .industry-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border-radius: 8px;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .industry-item:hover {
+            background-color: var(--light-gray);
+            transform: translateX(5px);
+        }
+
+        .industry-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            color: var(--primary-blue);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .industry-item:hover .industry-icon {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .industry-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background-color: var(--light-gray);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .review-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .review-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        .review-info h4 {
+            margin-bottom: 5px;
+            color: var(--primary-blue);
+        }
+
+        .review-info p {
+            margin-bottom: 0;
+            color: var(--teal-accent);
+            font-size: 0.9rem;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 0;
+        }
+
+        .review-rating {
+            color: #FFC107;
+            margin-top: 10px;
+        }
+
+        /* News Section */
+        .news {
+            background-color: var(--white);
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .news-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .news-image {
+            height: 200px;
+            background-color: var(--primary-blue);
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+
+        .news-card:hover .news-image {
+            transform: scale(1.05);
+        }
+
+        .news-content {
+            padding: 20px;
+        }
+
+        .news-date {
+            font-size: 0.9rem;
+            color: var(--teal-accent);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .news-title {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--primary-blue);
+        }
+
+        /* Contact CTA */
+        .contact-cta {
+            background-color: var(--teal-accent);
+            color: var(--white);
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .contact-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 30px auto 0;
+            display: flex;
+            gap: 15px;
+        }
+
+        .form-input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-charcoal);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo .logo-icon {
+            background-color: var(--white);
+        }
+
+        .footer-logo .logo-icon:after {
+            background-color: var(--primary-blue);
+        }
+
+        .footer-logo .logo-text {
+            color: var(--white);
+        }
+
+        .footer-about p {
+            opacity: 0.8;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            opacity: 0.8;
+        }
+
+        .contact-item i {
+            margin-right: 10px;
+            color: var(--teal-accent);
+        }
+
+        .footer-heading {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: var(--white);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            opacity: 0.8;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+            color: var(--teal-accent);
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: 15px;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            font-size: 14px;
+        }
+
+        .newsletter-btn {
+            background-color: var(--teal-accent);
+            color: var(--white);
+            border: none;
+            padding: 0 15px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-btn:hover {
+            background-color: #0099a3;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-link {
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background-color: var(--teal-accent);
+            transform: translateY(-2px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1024px) {
+            .about-content,
+            .usps-grid,
+            .news-grid,
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .industries-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1,
+            .home h1 {
+                font-size: 2.5rem;
+            }
+            
+            .about-content,
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-form {
+                flex-direction: column;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--white);
+                flex-direction: column;
+                box-shadow: var(--shadow);
+                padding: 20px;
+            }
+            
+            nav.active ul {
+                display: flex;
+            }
+            
+            nav li {
+                margin: 10px 0;
+            }
+            
+            .dropdown-content {
+                position: static;
+                box-shadow: none;
+                padding: 10px 0 10px 20px;
+            }
+            
+            .trust-bar-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .cert-logos {
+                justify-content: center;
+            }
+            
+            .about-stats,
+            .home-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .home-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero-content {
+                margin-left: 0;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .usps-grid,
+            .news-grid,
+            .reviews-grid,
+            .about-stats,
+            .home-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 50px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="https://www.pfenning-logistics.com/wp-content/uploads/2018/10/logo.png" style="width: 80px; height: 40px;">
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#services">Services <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <div class="mega-menu">
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-boxes"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Contract Logistics</h4>
+                                    </div>
+                                </div>
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-plane"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Air Freight</h4>
+                                    </div>
+                                </div>
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-network-wired"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Supply Chain Solutions</h4>
+                                    </div>
+                                </div>
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-warehouse"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Warehousing</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#industries">Industries <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <ul class="footer-links">
+                                <li><a href="#industries">Automotive</a></li>
+                                <li><a href="#industries">Healthcare</a></li>
+                                <li><a href="#industries">Technology</a></li>
+                                <li><a href="#industries">Retail</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#news">News</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="btn btn-header">Get Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="slide slide-1 active">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Global Pfenning Solutions</h1>
+                        <p>Streamlining supply chains with innovative technology and global expertise to drive your business forward.</p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-primary">Explore Services</a>
+                            <a href="#contact" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slide slide-2">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Supply Chain Excellence</h1>
+                        <p>Optimizing your logistics operations with end-to-end visibility and data-driven insights.</p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-primary">Our Solutions</a>
+                            <a href="#contact" class="btn btn-outline">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slide slide-3">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Innovation in Logistics</h1>
+                        <p>Leveraging cutting-edge technology to transform traditional supply chains into competitive advantages.</p>
+                        <div class="hero-buttons">
+                            <a href="#about" class="btn btn-primary">Learn More</a>
+                            <a href="#contact" class="btn btn-outline">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <div class="slider-dot active" data-slide="0"></div>
+            <div class="slider-dot" data-slide="1"></div>
+            <div class="slider-dot" data-slide="2"></div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container trust-bar-content">
+            <div class="trust-text">Certified & Compliant</div>
+            <div class="cert-logos">
+                <div class="cert-logo">ISO 9001</div>
+                <div class="cert-logo">TAPA</div>
+                <div class="cert-logo">C-TPAT</div>
+                <div class="cert-logo">GDP</div>
+                <div class="cert-logo">AEO</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Pfenning</h2>
+            <div class="about-content">
+                <img src="https://www.pfenning-logistics.com/wp-content/uploads/pfenning-mitarbeiter-familienfoto-848x565.jpg" style="width: 800px; height: 600px;">
+                <div class="about-text">
+                    <h2>Global Logistics Excellence Since 1995</h2>
+                    <p>Pfenning is a global leader in logistics and supply chain management, delivering innovative solutions for businesses worldwide. With over 25 years of experience, we've built a reputation for reliability, efficiency, and cutting-edge technology.</p>
+                    <p>Our team of over 5,000 logistics professionals operates across 150+ countries, providing end-to-end supply chain solutions tailored to your specific industry needs.</p>
+                    <p>We combine deep industry expertise with advanced technology to deliver logistics solutions that drive efficiency, reduce costs, and create competitive advantages for our clients.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Countries Served</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5,000+</div>
+                            <div class="stat-label">Team Members</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- USP Section -->
+    <section class="usps">
+        <div class="container">
+            <h2 class="section-title">Our Strengths</h2>
+            <div class="usps-grid">
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="usp-title">Global Network</h3>
+                    <p>With operations in over 150 countries, we provide seamless logistics solutions across the globe.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="usp-title">Security & Compliance</h3>
+                    <p>Our certified processes ensure your goods are secure and compliant with international regulations.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="usp-title">Smart Technology</h3>
+                    <p>Advanced tracking and analytics provide real-time visibility and data-driven insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-bg" style="background-image: url('https://www.waredock.com/wp-content/uploads/2019/10/contract_logistics.jpg');"></div>
+                    <div class="service-overlay">
+                        <h3 class="service-title">Contract Logistics</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-bg" style="background-image: url('https://logtrans.me/uploads/banner/image/2000x1020/banner2-airfreight-min2.jpg');"></div>
+                    <div class="service-overlay">
+                        <h3 class="service-title">Air & Ocean Freight</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-bg" style="background-image: url('https://mf-mx.com/wp-content/uploads/rec-automatizacion-1-1820x1024.jpg');"></div>
+                    <div class="service-overlay">
+                        <h3 class="service-title">Supply Chain Solutions</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-bg" style="background-image: url('https://th.bing.com/th/id/R.5c2c8c72d08c43c924b39539b7d0baaf?rik=0yXmybWOCIAcSA&pid=ImgRaw&r=0');"></div>
+                    <div class="service-overlay">
+                        <h3 class="service-title">Warehousing</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries" id="industries">
+        <div class="container">
+            <h2 class="section-title">Industry Sectors</h2>
+            <div class="industries-content">
+                <div class="map-container">
+                    <img src="https://meerutgdp.com/Asset/Meerut-Study/box7-image.PNG">
+                </div>
+                <div class="industries-list">
+                    <div class="industry-item">
+                        <div class="industry-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3 class="industry-title">Automotive</h3>
+                    </div>
+                    <div class="industry-item">
+                        <div class="industry-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 class="industry-title">Healthcare</h3>
+                    </div>
+                    <div class="industry-item">
+                        <div class="industry-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3 class="industry-title">Technology</h3>
+                    </div>
+                    <div class="industry-item">
+                        <div class="industry-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3 class="industry-title">Retail</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://www.ccbfinancial.com/images/uploads/632b8399-1603-449f-9baa-759cd7f0fa55.jpg" alt="Sarah Johnson" class="review-image">
+                        <div class="review-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Global Operations Director, TechCorp</p>
+                        </div>
+                    </div>
+                    <p class="review-text">"Pfennig transformed our supply chain with their innovative solutions. Our delivery times improved by 40% and costs reduced significantly."</p>
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://i1.rgstatic.net/ii/profile.image/11431281166763802-1686370099912_Q512/Mingliang-Bai.jpg" alt="Michael Chen" class="review-image">
+                        <div class="review-info">
+                            <h4>Michael Chen</h4>
+                            <p>Supply Chain Manager, AutoGlobal</p>
+                        </div>
+                    </div>
+                    <p class="review-text">"The team at Pfenning provided exceptional support during our global expansion. Their expertise in international logistics is unmatched."</p>
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://media.licdn.com/dms/image/D4E03AQGNaA25ZFocpw/profile-displayphoto-shrink_800_800/0/1661817294613?e=2147483647&v=beta&t=yOy6x42nJS8abxvXSz3kkkE5MyEDO48WEV6b_YLPRtI" alt="Elena Rodriguez" class="review-image">
+                        <div class="review-info">
+                            <h4>Elena Rodriguez</h4>
+                            <p>Logistics Director, HealthPlus</p>
+                        </div>
+                    </div>
+                    <p class="review-text">"Their temperature-controlled logistics for our pharmaceutical products have been flawless. We trust Pfenning with our most sensitive shipments."</p>
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news" id="news">
+        <div class="container">
+            <h2 class="section-title">Latest News</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-image" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.6TmeVImLAxnFaEcosQgoogHaF8?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    <div class="news-content">
+                        <div class="news-date">June 15, 2023</div>
+                        <h3 class="news-title">Pfenning Expands European Operations</h3>
+                        <p>New distribution centers in Germany and Poland enhance our European logistics network.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image" style="background-image: url('https://www.tsg-solutions.com/app/uploads/2022/10/Electric-trucks-on-a-row-with-charging-stations-1280x854.jpg');"></div>
+                    <div class="news-content">
+                        <div class="news-date">May 28, 2023</div>
+                        <h3 class="news-title">Sustainable Logistics Initiative</h3>
+                        <p>We're investing in electric vehicle fleets and carbon-neutral operations by 2030.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image" style="background-image: url('https://img.freepik.com/premium-photo/ai-powered-supply-chain-data-analytics_921479-2585.jpg');"></div>
+                    <div class="news-content">
+                        <div class="news-date">April 12, 2023</div>
+                        <h3 class="news-title">AI-Powered Supply Chain Analytics</h3>
+                        <p>Our new platform provides predictive insights to optimize inventory and reduce costs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact-cta" id="contact">
+        <div class="container">
+            <h2>Ready to optimize your supply chain?</h2>
+            <p>Contact our experts today for a customized logistics solution.</p>
+            <form class="contact-form">
+                <input type="text" class="form-input" placeholder="Your Name">
+                <input type="email" class="form-input" placeholder="Your Email">
+                <button type="submit" class="btn btn-primary">Get in Touch</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="https://www.pfenning-logistics.com/wp-content/uploads/2018/10/logo.png" style="width: 80px; height: 40px;">
+                    </div>
+                    <h3>About Us</h3>
+                    <p>Pfenning is a global leader in logistics and supply chain management, delivering innovative solutions for businesses worldwide.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Logistics Drive, Global City, GC 10001</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (800) 555-LOGI</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@pfenning.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#news">News</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#sustainability">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h3 class="footer-heading">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Contract Logistics</a></li>
+                        <li><a href="#services">Air Freight</a></li>
+                        <li><a href="#services">Ocean Freight</a></li>
+                        <li><a href="#services">Warehousing</a></li>
+                        <li><a href="#services">Supply Chain Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3 class="footer-heading">Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest updates and industry insights.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email">
+                        <button type="submit" class="newsletter-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pfenning. All rights reserved. Developed by Mohibul.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+
+        // Simple hover effect for service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 10px 20px rgba(0, 0, 0, 0.15)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.08)';
+            });
+        });
+
+        // Hero Slider
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.slider-dot');
+        let currentSlide = 0;
+        
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            currentSlide = (n + slides.length) % slides.length;
+            
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+        
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+            });
+        });
+        
+        // Auto slide change
+        setInterval(() => {
+            showSlide(currentSlide + 1);
+        }, 5000);
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.querySelector('nav').classList.remove('active');
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '5px 0';
+                header.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.padding = '15px 0';
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
